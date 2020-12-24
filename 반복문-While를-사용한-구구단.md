@@ -10,7 +10,7 @@ public class gugudan3 {
 		int i = 1; // 변수 선언
 		int n = scan.nextInt();
 		while(i < 10) // 조건 입력 {
-			System.out.println(n + " x " + i + " = " + i);
+			System.out.println(n + " x " + i + " = " + n*i);
 			i++; // 변수 업데이트 
 		}
 	}
